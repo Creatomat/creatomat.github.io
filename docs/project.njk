@@ -1,0 +1,34 @@
+---
+pagination:
+  data: projects
+  size: 1
+  alias: project
+permalink: "/projects/{{ project.slug }}/"
+layout: base.njk
+eleventyComputed:
+  title: "{{ project.title }}"
+---
+
+<article class="section px-0 py-6">
+  <h1 class="title is-2 is-spaced has-text-weight-bold has-text-white">{{ project.title }}</h1>
+  <p class="subtitle is-5 text-blush">{{ project.subtitle }}</p>
+  <p class="is-size-7 text-muted mb-5">{{ project.date }}</p>
+
+  <div class="columns is-multiline mb-5">
+    {% for img in project.images %}
+    <div class="column is-6-desktop is-6-tablet is-12-mobile">
+      <figure class="image is-16by9 bg-card border-orchid">
+        <img src="{{ img }}" alt="{{ project.title }}">
+      </figure>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="content has-text-light mb-6">
+    <p>{{ project.body }}</p>
+  </div>
+
+  <footer class="box bg-surface border-orchid text-muted is-size-7">
+    {{ project.footer }}
+  </footer>
+</article>

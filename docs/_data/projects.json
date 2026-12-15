@@ -1,14 +1,26 @@
 [
   {
+    "slug": "physicality",
     "title": "Physicality",
-    "desc": "2D gravity-flipping puzzle platformer built in Godot 4 with GDScript.",
-    "img": "/assets/physicality.png",
-    "url": "https://github.com/creatomat"
+    "subtitle": "2D gravity-flipping puzzle platformer built in Godot 4 with GDScript",
+    "date": "2026-10-15",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "A physics-driven puzzle platformer centered on instant gravity inversion, momentum conservation, and spatial level design in Godot 4.",
+    "footer": "Tagged: Godot 4 • GDScript • Game Dev"
   },
   {
+    "slug": "better-animations",
     "title": "Better-Animations",
-    "desc": "OptiFine custom entity model animations for Minecraft.",
-    "img": "/assets/better-animations.png",
-    "url": "https://modrinth.com"
+    "subtitle": "OptiFine custom entity model animations for Minecraft",
+    "date": "2026-09-20",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Custom entity model (CEM) resource pack delivering fluid walk cycles, idle motion, and combat reactions for vanilla Minecraft mobs.",
+    "footer": "Tagged: Minecraft • OptiFine • Modrinth"
   }
 ]

@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "physicality-gravity-devlog",
+    "title": "Physicality Gravity Engine Update",
+    "subtitle": "Refining rigid-body inversion and tile collision response in Godot 4",
+    "date": "2026-12-10",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Reworked the gravity-flipping physics step in GDScript so player momentum transfers cleanly across ceiling and wall transitions without snapping jitter.",
+    "footer": "Tagged: Godot 4 • GDScript • Physicality"
+  },
+  {
+    "slug": "local-ai-inference-notes",
+    "title": "Benchmarking Local Quantized Models",
+    "subtitle": "Memory bandwidth bottlenecks and token throughput on consumer GPUs",
+    "date": "2026-12-02",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Compared 4-bit and 6-bit GGUF quantization presets across multi-turn context lengths, focusing on KV-cache pressure and sustained generation speed.",
+    "footer": "Tagged: Local AI • Systems • Benchmarks"
+  },
+  {
+    "slug": "better-animations-rig-pass",
+    "title": "Better-Animations Entity Rig Pass",
+    "subtitle": "Cleaner procedural walk cycles and OptiFine CEM bone blending",
+    "date": "2026-11-24",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Updated joint pivot math and idle breathing curves for quadruped mobs so transitions between sprint, idle, and hurt frames stay smooth.",
+    "footer": "Tagged: Minecraft • OptiFine • Animation"
+  },
+  {
+    "slug": "custom-allocator-experiments",
+    "title": "Arena Allocators for Frame Scratch Data",
+    "subtitle": "Eliminating per-frame heap fragmentation in C++ game loops",
+    "date": "2026-11-12",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Built a linear double-buffered arena allocator for transient render commands and particle lists, cutting frame-time spikes during heavy scene updates.",
+    "footer": "Tagged: Systems • C++ • Memory"
+  },
+  {
+    "slug": "site-redesign-eleventy-bulma",
+    "title": "Rebuilding the Site with Eleventy & Bulma",
+    "subtitle": "Moving to data-driven static pages and a dark orchid theme",
+    "date": "2026-11-01",
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Replaced static HTML duplication with Eleventy JSON data templates and Bulma grid components styled around a custom dark-plum color palette.",
+    "footer": "Tagged: Eleventy • Bulma • Web"
+  }
+]
