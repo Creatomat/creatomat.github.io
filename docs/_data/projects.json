@@ -1,26 +1,54 @@
 [
   {
-    "slug": "physicality",
-    "title": "Physicality",
-    "subtitle": "2D gravity-flipping puzzle platformer built in Godot 4 with GDScript",
-    "date": "2026-10-15",
-    "images": [
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
-    ],
-    "body": "A physics-driven puzzle platformer centered on instant gravity inversion, momentum conservation, and spatial level design in Godot 4.",
-    "footer": "Tagged: Godot 4 • GDScript • Game Dev"
-  },
-  {
     "slug": "better-animations",
     "title": "Better-Animations",
     "subtitle": "OptiFine custom entity model animations for Minecraft",
     "date": "2026-09-20",
+    "tags": ["Minecraft"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
     "body": "Custom entity model (CEM) resource pack delivering fluid walk cycles, idle motion, and combat reactions for vanilla Minecraft mobs.",
     "footer": "Tagged: Minecraft • OptiFine • Modrinth"
+  },
+  {
+    "slug": "local-llm-router",
+    "title": "Local-LLM-Router",
+    "subtitle": "Lightweight OpenAI-compatible router for local GGUF models",
+    "date": "2026-11-18",
+    "tags": ["Local AI"],
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Routes local inference requests across llama.cpp workers based on VRAM budget, context length, and model quantization.",
+    "footer": "Tagged: Local AI • Python • Inference"
+  },
+  {
+    "slug": "nodemesh",
+    "title": "NodeMesh",
+    "subtitle": "Zero-config WireGuard & Caddy homelab server stack",
+    "date": "2026-11-05",
+    "tags": ["Cloud and Servers"],
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "Declarative Docker Compose templates for private game servers, reverse-proxied web services, and automated TLS over WireGuard tunnels.",
+    "footer": "Tagged: Cloud and Servers • Docker • Networking"
+  },
+  {
+    "slug": "physicality",
+    "title": "Physicality",
+    "subtitle": "2D gravity-flipping puzzle platformer built in Godot 4 with GDScript",
+    "date": "2026-10-15",
+    "tags": ["Random Projects"],
+    "images": [
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
+      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+    ],
+    "body": "A physics-driven puzzle platformer centered on instant gravity inversion, momentum conservation, and spatial level design in Godot 4.",
+    "footer": "Tagged: Random Projects • Godot 4 • GDScript"
   }
 ]

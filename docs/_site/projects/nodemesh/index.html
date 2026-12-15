@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NodeMesh</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1/css/bulma.min.css">
+  <style>
+    html {
+      background-color: #040712;
+    }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: transparent;
+      color: #e8effc;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      padding: 0 10%;
+      background-color: rgba(11, 17, 36, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(93, 124, 226, 0.35);
+    }
+    #vanta-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+    }
+    #vanta-bg::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(to right, rgba(4, 7, 18, 0.92) 0%, rgba(4, 7, 18, 0.72) 45%, rgba(4, 7, 18, 0) 80%);
+    }
+    @media (max-width: 768px) {
+      header {
+        padding: 0 5%;
+      }
+      main {
+        padding: 0 5% 10vh;
+      }
+      a.box.bg-card {
+        aspect-ratio: 1 / 1;
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem !important;
+      }
+      a.box.bg-card .image.is-96x96 {
+        width: 48px;
+        height: 48px;
+      }
+      #vanta-bg::after {
+        background: linear-gradient(to bottom, rgba(4, 7, 18, 0.75) 0%, rgba(4, 7, 18, 0.35) 100%);
+      }
+    }
+    main {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0 10% 10vh;
+    }
+    .bg-surface { background-color: #0b1124 !important; color: #e8effc !important; }
+    .bg-card { background-color: #111933 !important; color: #e8effc !important; }
+    .bg-card:hover { background-color: #182345 !important; border-color: #5D7CE2 !important; }
+    .bg-accent { background-color: #8CB4FF !important; color: #040712 !important; border-color: transparent !important; }
+    .bg-accent:hover { background-color: #C7DCFF !important; color: #040712 !important; }
+    .text-blush { color: #C7DCFF !important; }
+    .text-muted { color: #9db1d6 !important; }
+    .border-orchid { border: 1px solid rgba(93, 124, 226, 0.35) !important; }
+    .border-none { border-color: transparent !important; }
+    .button:hover { background-color: #2642B8 !important; color: #C7DCFF !important; }
+    .dropdown-item { color: #e8effc !important; background-color: transparent !important; }
+    .dropdown-item:hover { background-color: #2642B8 !important; color: #C7DCFF !important; }
+    .scroll-fade {
+      max-height: 22vh;
+      overflow-y: auto;
+      padding-bottom: 2.5rem;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(93, 124, 226, 0.4) transparent;
+      -webkit-mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+      mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+    }
+    .scroll-link:hover .scroll-title { color: #C7DCFF !important; }
+    .modal:target { display: flex; }
+    .modal-background { background-color: rgba(4, 7, 18, 0.82) !important; }
+    .modal-card { border-radius: 0.75rem; overflow: hidden; }
+    .modal-card-head { border-bottom: 1px solid rgba(93, 124, 226, 0.35) !important; box-shadow: none !important; }
+    #mobile-nav-panel summary { list-style: none; cursor: pointer; }
+    #mobile-nav-panel summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body>
+
+  <div id="vanta-bg" aria-hidden="true"></div>
+
+  <header>
+    <nav class="columns is-vcentered is-multiline py-2 mt-0 mb-0 is-hidden-mobile">
+      <div class="column is-3-desktop is-3-tablet py-1">
+        <a href="/" class="is-size-4 has-text-weight-bold text-blush">Creatomat</a>
+      </div>
+
+      <div class="column is-6-desktop is-5-tablet has-text-centered py-1">
+        <div class="box is-inline-block p-1 mb-0 bg-surface border-orchid">
+          <a href="/" class="button px-3 bg-surface text-blush border-none"><span class="icon is-small"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><span>Home</span></a>
+          <div class="dropdown is-hoverable">
+            <div class="dropdown-trigger">
+              <button class="button px-3 bg-surface text-blush border-none" aria-haspopup="true">Updates &#9662;</button>
+            </div>
+            <div class="dropdown-menu has-text-left" role="menu">
+              <div class="dropdown-content bg-surface border-orchid">
+                
+                <a href="/posts/better-animations-rig-pass/" class="dropdown-item">Better-Animations Entity Rig Pass</a>
+                
+                <a href="/posts/local-ai-inference-notes/" class="dropdown-item">Benchmarking Local Quantized Models</a>
+                
+                <a href="/posts/self-hosting-containers/" class="dropdown-item">Self-Hosting Game &amp; Inference Containers</a>
+                
+                <a href="/posts/physicality-gravity-devlog/" class="dropdown-item">Physicality Gravity Engine Update</a>
+                
+                <a href="/posts/site-redesign-eleventy-bulma/" class="dropdown-item">Rebuilding the Site with Eleventy &amp; Bulma</a>
+                
+              </div>
+            </div>
+          </div>
+          <div class="dropdown is-hoverable">
+            <div class="dropdown-trigger">
+              <button class="button px-3 bg-surface text-blush border-none" aria-haspopup="true">Projects &#9662;</button>
+            </div>
+            <div class="dropdown-menu has-text-left" role="menu">
+              <div class="dropdown-content bg-surface border-orchid">
+                
+                <a href="/projects/better-animations/" class="dropdown-item">Better-Animations</a>
+                
+                <a href="/projects/local-llm-router/" class="dropdown-item">Local-LLM-Router</a>
+                
+                <a href="/projects/nodemesh/" class="dropdown-item">NodeMesh</a>
+                
+                <a href="/projects/physicality/" class="dropdown-item">Physicality</a>
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="column is-3-desktop is-4-tablet has-text-right py-1">
+        <a href="mailto:placeholder@example.com" class="button bg-surface border-orchid" aria-label="Email">&#9993;</a>
+        <a href="#support" class="button bg-accent has-text-weight-bold"><span class="icon is-small"><img src="https://cdn.simpleicons.org/kofi/040712" alt="" width="16" height="16"></span><span>Support me</span></a>
+      </div>
+    </nav>
+
+    <nav class="is-flex is-align-items-center is-justify-content-space-between py-3 is-hidden-tablet">
+      <div class="is-flex is-align-items-center">
+        <button type="button" id="mobile-menu-btn" class="button bg-surface border-orchid mr-3" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <a href="/" class="is-size-5 has-text-weight-bold text-blush">Creatomat</a>
+      </div>
+
+      <div class="buttons mb-0">
+        <a href="mailto:placeholder@example.com" class="button bg-surface border-orchid mb-0" aria-label="Email">&#9993;</a>
+        <a href="#support" class="button bg-accent mb-0" aria-label="Support me"><span class="icon is-small"><img src="https://cdn.simpleicons.org/kofi/040712" alt="" width="16" height="16"></span></a>
+      </div>
+    </nav>
+
+    <div id="mobile-nav-panel" class="is-hidden is-hidden-tablet pb-3">
+      <div class="box bg-surface border-orchid p-2 mb-0">
+        <a href="/" class="dropdown-item has-text-weight-semibold text-blush"><span class="icon is-small mr-2"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><span>Home</span></a>
+        <details>
+          <summary class="dropdown-item has-text-weight-semibold text-blush">Updates &#9662;</summary>
+          
+          <a href="/posts/better-animations-rig-pass/" class="dropdown-item pl-5">Better-Animations Entity Rig Pass</a>
+          
+          <a href="/posts/local-ai-inference-notes/" class="dropdown-item pl-5">Benchmarking Local Quantized Models</a>
+          
+          <a href="/posts/self-hosting-containers/" class="dropdown-item pl-5">Self-Hosting Game &amp; Inference Containers</a>
+          
+          <a href="/posts/physicality-gravity-devlog/" class="dropdown-item pl-5">Physicality Gravity Engine Update</a>
+          
+          <a href="/posts/site-redesign-eleventy-bulma/" class="dropdown-item pl-5">Rebuilding the Site with Eleventy &amp; Bulma</a>
+          
+        </details>
+        <details>
+          <summary class="dropdown-item has-text-weight-semibold text-blush">Projects &#9662;</summary>
+          
+          <a href="/projects/better-animations/" class="dropdown-item pl-5">Better-Animations</a>
+          
+          <a href="/projects/local-llm-router/" class="dropdown-item pl-5">Local-LLM-Router</a>
+          
+          <a href="/projects/nodemesh/" class="dropdown-item pl-5">NodeMesh</a>
+          
+          <a href="/projects/physicality/" class="dropdown-item pl-5">Physicality</a>
+          
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    
+<article class="section px-0 py-6">
+  <h1 class="title is-2 is-spaced has-text-weight-bold has-text-white">NodeMesh</h1>
+  <p class="subtitle is-5 text-blush">Zero-config WireGuard &amp; Caddy homelab server stack</p>
+  <p class="is-size-7 text-muted mb-5">2026-11-05</p>
+
+  <div class="columns is-multiline mb-5">
+    
+    <div class="column is-6-desktop is-6-tablet is-12-mobile">
+      <figure class="image is-16by9 bg-card border-orchid">
+        <img src="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; width=&#39;320&#39; height=&#39;180&#39;%3E%3C/svg%3E" alt="NodeMesh">
+      </figure>
+    </div>
+    
+    <div class="column is-6-desktop is-6-tablet is-12-mobile">
+      <figure class="image is-16by9 bg-card border-orchid">
+        <img src="data:image/svg+xml,%3Csvg xmlns=&#39;http://www.w3.org/2000/svg&#39; width=&#39;320&#39; height=&#39;180&#39;%3E%3C/svg%3E" alt="NodeMesh">
+      </figure>
+    </div>
+    
+  </div>
+
+  <div class="content has-text-light mb-6">
+    <p>Declarative Docker Compose templates for private game servers, reverse-proxied web services, and automated TLS over WireGuard tunnels.</p>
+  </div>
+
+  <footer class="box bg-surface border-orchid text-muted is-size-7">
+    Tagged: Cloud and Servers • Docker • Networking
+  </footer>
+</article>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+  <script>
+    const vantaQuery = window.matchMedia("(max-width: 768px)");
+    let vantaEffect;
+
+    function initVanta() {
+      if (vantaEffect) vantaEffect.destroy();
+      const base = {
+        el: "#vanta-bg",
+        mouseControls: false,
+        touchControls: false,
+        gyroControls: false,
+        minHeight: 200.00,
+        minWidth: 200.00,
+        scale: 1.00,
+        scaleMobile: 1.00
+      };
+      vantaEffect = vantaQuery.matches
+        ? VANTA.WAVES({ ...base, color: 0x0d1b42, shininess: 35.00, waveHeight: 15.00, waveSpeed: 0.75, zoom: 0.85 })
+        : VANTA.GLOBE({ ...base, color: 0x5D7CE2, color2: 0x8CB4FF, backgroundColor: 0x040712 });
+    }
+
+    initVanta();
+    vantaQuery.addEventListener("change", initVanta);
+
+    const mobileBtn = document.getElementById("mobile-menu-btn");
+    const mobilePanel = document.getElementById("mobile-nav-panel");
+    mobileBtn.addEventListener("click", () => {
+      const hidden = mobilePanel.classList.toggle("is-hidden");
+      mobileBtn.setAttribute("aria-expanded", String(!hidden));
+    });
+  </script>
+
+</body>
+</html>
