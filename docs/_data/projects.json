@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Physicality",
+    "desc": "2D gravity-flipping puzzle platformer built in Godot 4 with GDScript.",
+    "img": "/assets/physicality.png",
+    "url": "https://github.com/creatomat"
+  },
+  {
+    "title": "Better-Animations",
+    "desc": "OptiFine custom entity model animations for Minecraft.",
+    "img": "/assets/better-animations.png",
+    "url": "https://modrinth.com"
+  }
+]

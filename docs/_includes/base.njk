@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title or "Creatomat" }}</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 0 10%;
+      background-color: #09020b;
+      background-image: radial-gradient(circle at 75% 35%, rgba(142, 30, 162, 0.35), rgba(21, 6, 27, 0.6) 40%, #09020b 75%);
+      color: #f5e6f3;
+    }
+    @media (max-width: 600px) {
+      body {
+        padding: 0 5%;
+      }
+    }
+    main.w3-block {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .bg-surface { background-color: #15061b !important; color: #f5e6f3 !important; }
+    .bg-card { background-color: #1f0a27 !important; color: #f5e6f3 !important; }
+    .bg-card:hover { background-color: #2a0e35 !important; border-color: #C654C3 !important; }
+    .bg-accent { background-color: #ED96D7 !important; color: #09020b !important; }
+    .bg-accent:hover { background-color: #FFC0DE !important; color: #09020b !important; }
+    .text-accent { color: #ED96D7 !important; }
+    .text-blush { color: #FFC0DE !important; }
+    .text-muted { color: #c79ec2 !important; }
+    .border-orchid { border-color: rgba(198, 84, 195, 0.35) !important; }
+    .w3-button:hover { background-color: #8E1EA2 !important; color: #FFC0DE !important; }
+  </style>
+</head>
+<body>
+
+  <header class="w3-block">
+    <nav class="w3-row w3-padding-16">
+      <div class="w3-col l3 m3 s12 w3-padding-small">
+        <a href="/" class="w3-button w3-xlarge text-blush"><b>Creatomat</b></a>
+      </div>
+
+      <div class="w3-col l6 m5 s12 w3-center w3-padding-small">
+        <div class="w3-show-inline-block w3-border border-orchid bg-surface w3-round-large">
+          <div class="w3-dropdown-hover">
+            <button class="w3-button w3-round-large">Home &#9662;</button>
+            <div class="w3-dropdown-content w3-bar-block w3-border border-orchid bg-surface w3-round">
+              <a href="/" class="w3-bar-item w3-button">Home</a>
+            </div>
+          </div>
+          <div class="w3-dropdown-hover">
+            <button class="w3-button w3-round-large">Updates &#9662;</button>
+            <div class="w3-dropdown-content w3-bar-block w3-border border-orchid bg-surface w3-round">
+              <a href="/blog/" class="w3-bar-item w3-button">Updates</a>
+            </div>
+          </div>
+          <div class="w3-dropdown-hover">
+            <button class="w3-button w3-round-large">Projects &#9662;</button>
+            <div class="w3-dropdown-content w3-bar-block w3-border border-orchid bg-surface w3-round">
+              {% for p in projects %}
+              <a href="{{ p.url }}" class="w3-bar-item w3-button">{{ p.title }}</a>
+              {% endfor %}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="w3-col l3 m4 s12 w3-right-align w3-padding-small">
+        <a href="mailto:placeholder@example.com" class="w3-button w3-border border-orchid bg-surface w3-round" aria-label="Email">&#9993;</a>
+        <a href="#support" class="w3-button bg-accent w3-round"><b>Support me</b></a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="w3-block">
+    {{ content | safe }}
+  </main>
+
+</body>
+</html>
