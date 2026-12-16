@@ -3,16 +3,16 @@ layout: base.njk
 title: Home
 ---
 
-<section class="section px-0 py-4">
+<section class="section px-0 pb-4 hero-top">
   <div class="columns">
     <div class="column is-7-desktop is-9-tablet is-12-mobile">
-      <h1 class="title is-1 is-spaced has-text-weight-bold has-text-white">Leon Rodrigues</h1>
+      <h1 class="title is-1 is-spaced has-text-weight-bold has-text-white font-marvel">Leon Rodrigues</h1>
       <p class="subtitle is-5 mb-5 text-muted">CS Undergrad • Game Dev, Systems &amp; Local AI</p>
       <div class="buttons mt-6">
         <a href="https://github.com/creatomat" class="button bg-accent has-text-weight-bold mr-2"><span class="icon is-small"><img src="https://cdn.simpleicons.org/github/040712" alt="" width="16" height="16"></span><span>GitHub</span></a>
-        <a href="https://www.youtube.com" class="button bg-surface border-orchid mr-2"><span class="icon is-small"><img src="https://cdn.simpleicons.org/youtube/e8effc" alt="" width="16" height="16"></span><span>YouTube</span></a>
-        <a href="https://modrinth.com" class="button bg-surface border-orchid mr-2"><span class="icon is-small"><img src="https://cdn.simpleicons.org/modrinth/e8effc" alt="" width="16" height="16"></span><span>Modrinth</span></a>
-        <a href="https://www.curseforge.com" class="button bg-surface border-orchid"><span class="icon is-small"><img src="https://cdn.simpleicons.org/curseforge/e8effc" alt="" width="16" height="16"></span><span>CurseForge</span></a>
+        <a href="https://www.youtube.com" class="button bg-surface border-blue hover-youtube mr-2"><span class="icon is-small"><img src="https://cdn.simpleicons.org/youtube/e8effc" alt="" width="16" height="16"></span><span>YouTube</span></a>
+        <a href="https://modrinth.com" class="button bg-surface border-blue hover-modrinth mr-2"><span class="icon is-small"><img src="https://cdn.simpleicons.org/modrinth/e8effc" alt="" width="16" height="16"></span><span>Modrinth</span></a>
+        <a href="https://www.curseforge.com" class="button bg-surface border-blue hover-curseforge"><span class="icon is-small"><img src="https://cdn.simpleicons.org/curseforge/e8effc" alt="" width="16" height="16"></span><span>CurseForge</span></a>
       </div>
     </div>
   </div>
@@ -21,7 +21,7 @@ title: Home
 <section class="section px-0 py-2">
   <div class="columns">
     <div class="column is-7-desktop is-9-tablet is-12-mobile">
-      <h2 class="is-size-6 has-text-weight-bold text-blush mb-2">What I've been working on:</h2>
+      <h2 class="is-size-6 has-text-weight-bold text-ice mb-2">What I've been working on:</h2>
       <nav class="scroll-fade" aria-label="Updates">
         {% for post in posts %}
         <a href="/posts/{{ post.slug }}/" class="is-block py-2 scroll-link">
@@ -38,7 +38,7 @@ title: Home
   <div class="columns is-multiline is-mobile">
     {% for c in categories %}
     <div class="column is-3-desktop is-6-tablet is-6-mobile">
-      <a href="#cat-{{ c.slug }}" class="box is-block has-text-centered py-6 bg-card border-orchid">
+      <a href="#cat-{{ c.slug }}" class="box is-block has-text-centered py-6 bg-card border-blue">
         <figure class="image is-96x96 is-inline-block">
           <img src="{{ c.img | default: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3C/svg%3E" }}" alt="{{ c.title }}">
         </figure>
@@ -52,9 +52,9 @@ title: Home
 {% for c in categories %}
 <div id="cat-{{ c.slug }}" class="modal">
   <a href="#_" class="modal-background" aria-label="Close"></a>
-  <div class="modal-card border-orchid">
+  <div class="modal-card border-blue">
     <header class="modal-card-head bg-surface">
-      <p class="modal-card-title text-blush">{{ c.title }}</p>
+      <p class="modal-card-title text-ice">{{ c.title }}</p>
       <a href="#_" class="delete" aria-label="close"></a>
     </header>
     <section class="modal-card-body bg-card">
@@ -70,7 +70,7 @@ title: Home
       {% endcapture %}
       {% assign project_items = project_items | strip %}
       {% if project_items != "" %}
-        <p class="is-size-7 has-text-weight-bold text-blush mb-2">Projects</p>
+        <p class="is-size-7 has-text-weight-bold text-ice mb-2">Projects</p>
         <div class="mb-4">{{ project_items }}</div>
       {% endif %}
 
@@ -86,7 +86,7 @@ title: Home
       {% endcapture %}
       {% assign post_items = post_items | strip %}
       {% if post_items != "" %}
-        <p class="is-size-7 has-text-weight-bold text-blush mb-2">Updates</p>
+        <p class="is-size-7 has-text-weight-bold text-ice mb-2">Updates</p>
         <div>{{ post_items }}</div>
       {% endif %}
 

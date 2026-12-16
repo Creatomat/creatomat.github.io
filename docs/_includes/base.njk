@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title or "Creatomat" }}</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1/css/bulma.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=Marvel:wght@400;700&family=Roboto:wght@400;600;700&display=swap">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
@@ -14,18 +15,18 @@
   <header>
     <nav class="columns is-vcentered is-multiline py-2 mt-0 mb-0 is-hidden-mobile">
       <div class="column is-3-desktop is-3-tablet py-1">
-        <a href="/" class="is-size-4 has-text-weight-bold text-blush">Creatomat</a>
+        <a href="/" class="is-size-4 has-text-weight-bold text-ice font-marvel">Creatomat</a>
       </div>
 
       <div class="column is-6-desktop is-5-tablet has-text-centered py-1">
-        <div class="box is-inline-block p-1 mb-0 bg-surface border-orchid">
-          <a href="/" class="button px-3 bg-surface text-blush border-none"><span class="icon is-small"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><span>Home</span></a>
+        <div class="box is-inline-block p-1 mb-0 bg-surface border-blue">
+          <a href="/" class="button px-3 bg-surface text-ice border-none"><span class="icon is-small"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><span>Home</span></a>
           <div class="dropdown is-hoverable">
             <div class="dropdown-trigger">
-              <button class="button px-3 bg-surface text-blush border-none" aria-haspopup="true">Updates &#9662;</button>
+              <button class="button px-3 bg-surface text-ice border-none" aria-haspopup="true">Updates &#9662;</button>
             </div>
             <div class="dropdown-menu has-text-left" role="menu">
-              <div class="dropdown-content bg-surface border-orchid">
+              <div class="dropdown-content bg-surface border-blue">
                 {% for post in posts %}
                 <a href="/posts/{{ post.slug }}/" class="dropdown-item">{{ post.title }}</a>
                 {% endfor %}
@@ -34,10 +35,10 @@
           </div>
           <div class="dropdown is-hoverable">
             <div class="dropdown-trigger">
-              <button class="button px-3 bg-surface text-blush border-none" aria-haspopup="true">Projects &#9662;</button>
+              <button class="button px-3 bg-surface text-ice border-none" aria-haspopup="true">Projects &#9662;</button>
             </div>
             <div class="dropdown-menu has-text-left" role="menu">
-              <div class="dropdown-content bg-surface border-orchid">
+              <div class="dropdown-content bg-surface border-blue">
                 {% for p in projects %}
                 <a href="/projects/{{ p.slug }}/" class="dropdown-item">{{ p.title }}</a>
                 {% endfor %}
@@ -48,34 +49,34 @@
       </div>
 
       <div class="column is-3-desktop is-4-tablet has-text-right py-1">
-        <a href="mailto:placeholder@example.com" class="button bg-surface border-orchid" aria-label="Email">&#9993;</a>
+        <a href="mailto:placeholder@example.com" class="button bg-surface border-blue" aria-label="Email">&#9993;</a>
         <a href="#support" class="button bg-accent has-text-weight-bold"><span class="icon is-small"><img src="https://cdn.simpleicons.org/kofi/040712" alt="" width="16" height="16"></span><span>Support me</span></a>
       </div>
     </nav>
 
     <nav class="is-flex is-align-items-center is-justify-content-space-between py-3 is-hidden-tablet">
       <div class="is-flex is-align-items-center">
-        <button type="button" id="mobile-menu-btn" class="button bg-surface border-orchid mr-3" aria-label="Menu" aria-expanded="false">&#9776;</button>
-        <a href="/" class="is-size-5 has-text-weight-bold text-blush">Creatomat</a>
+        <button type="button" id="mobile-menu-btn" class="button bg-surface border-blue mr-3" aria-label="Menu" aria-expanded="false">&#9776;</button>
+        <a href="/" class="is-size-5 has-text-weight-bold text-ice font-marvel">Creatomat</a>
       </div>
 
       <div class="buttons mb-0">
-        <a href="mailto:placeholder@example.com" class="button bg-surface border-orchid mb-0" aria-label="Email">&#9993;</a>
+        <a href="mailto:placeholder@example.com" class="button bg-surface border-blue mb-0" aria-label="Email">&#9993;</a>
         <a href="#support" class="button bg-accent mb-0" aria-label="Support me"><span class="icon is-small"><img src="https://cdn.simpleicons.org/kofi/040712" alt="" width="16" height="16"></span></a>
       </div>
     </nav>
 
     <div id="mobile-nav-panel" class="is-hidden is-hidden-tablet pb-3">
-      <div class="box bg-surface border-orchid p-2 mb-0">
-        <a href="/" class="dropdown-item has-text-weight-semibold text-blush"><span class="icon is-small mr-2"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><span>Home</span></a>
+      <div class="box bg-surface border-blue p-2 mb-0">
+        <a href="/" class="dropdown-item has-text-weight-semibold text-ice"><span class="icon is-small mr-2"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></span><span>Home</span></a>
         <details>
-          <summary class="dropdown-item has-text-weight-semibold text-blush">Updates &#9662;</summary>
+          <summary class="dropdown-item has-text-weight-semibold text-ice">Updates &#9662;</summary>
           {% for post in posts %}
           <a href="/posts/{{ post.slug }}/" class="dropdown-item pl-5">{{ post.title }}</a>
           {% endfor %}
         </details>
         <details>
-          <summary class="dropdown-item has-text-weight-semibold text-blush">Projects &#9662;</summary>
+          <summary class="dropdown-item has-text-weight-semibold text-ice">Projects &#9662;</summary>
           {% for p in projects %}
           <a href="/projects/{{ p.slug }}/" class="dropdown-item pl-5">{{ p.title }}</a>
           {% endfor %}
@@ -89,8 +90,8 @@
   </main>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
   <script>
     const vantaQuery = window.matchMedia("(max-width: 768px)");
     let vantaEffect;

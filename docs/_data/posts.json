@@ -1,67 +1,67 @@
 [
   {
-    "slug": "better-animations-rig-pass",
-    "title": "Better-Animations Entity Rig Pass",
-    "subtitle": "Cleaner procedural walk cycles and OptiFine CEM bone blending",
-    "date": "2026-11-24",
-    "tags": ["Minecraft"],
+    "slug": "post-1",
+    "title": "Post 1",
+    "subtitle": "Subtitle 1",
+    "date": "2026-01-01",
+    "tags": ["Category 1"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Updated joint pivot math and idle breathing curves for quadruped mobs so transitions between sprint, idle, and hurt frames stay smooth.",
-    "footer": "Tagged: Minecraft • OptiFine • Animation"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 1"
   },
   {
-    "slug": "local-ai-inference-notes",
-    "title": "Benchmarking Local Quantized Models",
-    "subtitle": "Memory bandwidth bottlenecks and token throughput on consumer GPUs",
-    "date": "2026-12-02",
-    "tags": ["Local AI"],
+    "slug": "post-2",
+    "title": "Post 2",
+    "subtitle": "Subtitle 2",
+    "date": "2026-01-02",
+    "tags": ["Category 2"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Compared 4-bit and 6-bit GGUF quantization presets across multi-turn context lengths, focusing on KV-cache pressure and sustained generation speed.",
-    "footer": "Tagged: Local AI • Systems • Benchmarks"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 2"
   },
   {
-    "slug": "self-hosting-containers",
-    "title": "Self-Hosting Game & Inference Containers",
-    "subtitle": "Reverse proxies, TLS termination, and low-overhead VPS orchestration",
-    "date": "2026-11-12",
-    "tags": ["Cloud and Servers"],
+    "slug": "post-3",
+    "title": "Post 3",
+    "subtitle": "Subtitle 3",
+    "date": "2026-01-03",
+    "tags": ["Category 3"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Migrated dedicated Minecraft and API nodes onto isolated rootless containers behind Caddy with automated backups and health checks.",
-    "footer": "Tagged: Cloud and Servers • Docker • Linux"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 3"
   },
   {
-    "slug": "physicality-gravity-devlog",
-    "title": "Physicality Gravity Engine Update",
-    "subtitle": "Refining rigid-body inversion and tile collision response in Godot 4",
-    "date": "2026-12-10",
-    "tags": ["Random Projects"],
+    "slug": "post-4",
+    "title": "Post 4",
+    "subtitle": "Subtitle 4",
+    "date": "2026-01-04",
+    "tags": ["Category 4"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Reworked the gravity-flipping physics step in GDScript so player momentum transfers cleanly across ceiling and wall transitions without snapping jitter.",
-    "footer": "Tagged: Random Projects • Godot 4 • Physicality"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 4"
   },
   {
-    "slug": "site-redesign-eleventy-bulma",
-    "title": "Rebuilding the Site with Eleventy & Bulma",
-    "subtitle": "Moving to data-driven static pages and a midnight-blue theme",
-    "date": "2026-11-01",
-    "tags": ["Random Projects", "Cloud and Servers"],
+    "slug": "post-5",
+    "title": "Post 5",
+    "subtitle": "Subtitle 5",
+    "date": "2026-01-05",
+    "tags": ["Category 4", "Category 3"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Replaced static HTML duplication with Eleventy JSON data templates and Bulma grid components styled around a custom dark-blue color palette.",
-    "footer": "Tagged: Random Projects • Cloud and Servers • Web"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 5"
   }
 ]

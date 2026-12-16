@@ -1,54 +1,54 @@
 [
   {
-    "slug": "better-animations",
-    "title": "Better-Animations",
-    "subtitle": "OptiFine custom entity model animations for Minecraft",
-    "date": "2026-09-20",
-    "tags": ["Minecraft"],
+    "slug": "project-1",
+    "title": "Project 1",
+    "subtitle": "Subtitle 1",
+    "date": "2026-01-01",
+    "tags": ["Category 1"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Custom entity model (CEM) resource pack delivering fluid walk cycles, idle motion, and combat reactions for vanilla Minecraft mobs.",
-    "footer": "Tagged: Minecraft • OptiFine • Modrinth"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 1"
   },
   {
-    "slug": "local-llm-router",
-    "title": "Local-LLM-Router",
-    "subtitle": "Lightweight OpenAI-compatible router for local GGUF models",
-    "date": "2026-11-18",
-    "tags": ["Local AI"],
+    "slug": "project-2",
+    "title": "Project 2",
+    "subtitle": "Subtitle 2",
+    "date": "2026-01-02",
+    "tags": ["Category 2"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Routes local inference requests across llama.cpp workers based on VRAM budget, context length, and model quantization.",
-    "footer": "Tagged: Local AI • Python • Inference"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 2"
   },
   {
-    "slug": "nodemesh",
-    "title": "NodeMesh",
-    "subtitle": "Zero-config WireGuard & Caddy homelab server stack",
-    "date": "2026-11-05",
-    "tags": ["Cloud and Servers"],
+    "slug": "project-3",
+    "title": "Project 3",
+    "subtitle": "Subtitle 3",
+    "date": "2026-01-03",
+    "tags": ["Category 3"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "Declarative Docker Compose templates for private game servers, reverse-proxied web services, and automated TLS over WireGuard tunnels.",
-    "footer": "Tagged: Cloud and Servers • Docker • Networking"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 3"
   },
   {
-    "slug": "physicality",
-    "title": "Physicality",
-    "subtitle": "2D gravity-flipping puzzle platformer built in Godot 4 with GDScript",
-    "date": "2026-10-15",
-    "tags": ["Random Projects"],
+    "slug": "project-4",
+    "title": "Project 4",
+    "subtitle": "Subtitle 4",
+    "date": "2026-01-04",
+    "tags": ["Category 4"],
     "images": [
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
     ],
-    "body": "A physics-driven puzzle platformer centered on instant gravity inversion, momentum conservation, and spatial level design in Godot 4.",
-    "footer": "Tagged: Random Projects • Godot 4 • GDScript"
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+    "footer": "Footer 4"
   }
 ]

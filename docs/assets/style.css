@@ -1,3 +1,7 @@
+:root {
+  --bulma-body-family: "Roboto", sans-serif;
+}
+
 html {
   background-color: #040712;
 }
@@ -8,6 +12,7 @@ body {
   flex-direction: column;
   background-color: transparent;
   color: #e8effc;
+  font-family: "Roboto", sans-serif;
 }
 
 header {
@@ -48,11 +53,17 @@ main {
 .bg-card:hover { background-color: #182345 !important; border-color: #5D7CE2 !important; }
 .bg-accent { background-color: #8CB4FF !important; color: #040712 !important; border-color: transparent !important; }
 .bg-accent:hover { background-color: #C7DCFF !important; color: #040712 !important; }
-.text-blush { color: #C7DCFF !important; }
+.text-ice { color: #C7DCFF !important; }
 .text-muted { color: #9db1d6 !important; }
-.border-orchid { border: 1px solid rgba(93, 124, 226, 0.35) !important; }
+.border-blue { border: 1px solid rgba(93, 124, 226, 0.35) !important; }
 .border-none { border-color: transparent !important; }
+.font-marvel { font-family: "Marvel", sans-serif; }
+.hero-top { padding-top: calc(1rem + 10vh) !important; }
+.button, a.box.bg-card { font-family: "IBM Plex Mono", monospace; }
 .button:hover { background-color: #2642B8 !important; color: #C7DCFF !important; }
+.button.hover-youtube:hover { background-color: #c41e25 !important; border-color: #ff4d4d !important; color: #ffffff !important; }
+.button.hover-modrinth:hover { background-color: #168a49 !important; border-color: #1bd96a !important; color: #ffffff !important; }
+.button.hover-curseforge:hover { background-color: #c84b18 !important; border-color: #f16436 !important; color: #ffffff !important; }
 .dropdown-item { color: #e8effc !important; background-color: transparent !important; }
 .dropdown-item:hover { background-color: #2642B8 !important; color: #C7DCFF !important; }
 

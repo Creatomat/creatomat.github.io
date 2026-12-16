@@ -1,26 +1,26 @@
 [
   {
-    "slug": "minecraft",
-    "title": "Minecraft",
-    "tag": "Minecraft",
+    "slug": "category-1",
+    "title": "Category 1",
+    "tag": "Category 1",
     "img": ""
   },
   {
-    "slug": "local-ai",
-    "title": "Local AI",
-    "tag": "Local AI",
+    "slug": "category-2",
+    "title": "Category 2",
+    "tag": "Category 2",
     "img": ""
   },
   {
-    "slug": "cloud-and-servers",
-    "title": "Cloud and Servers",
-    "tag": "Cloud and Servers",
+    "slug": "category-3",
+    "title": "Category 3",
+    "tag": "Category 3",
     "img": ""
   },
   {
-    "slug": "random-projects",
-    "title": "Random Projects",
-    "tag": "Random Projects",
+    "slug": "category-4",
+    "title": "Category 4",
+    "tag": "Category 4",
     "img": ""
   }
 ]
