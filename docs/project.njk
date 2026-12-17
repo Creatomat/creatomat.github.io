@@ -14,6 +14,14 @@ eleventyComputed:
   <p class="subtitle is-5 text-ice">{{ project.subtitle }}</p>
   <p class="is-size-7 text-muted mb-5">{{ project.date }}</p>
 
+  {% if project.links and project.links.length %}
+  <div class="buttons mb-5">
+    {% for link in project.links %}
+    <a href="{{ link.contents }}" class="button bg-surface border-blue{% if link.title | lower == 'modrinth' %} hover-modrinth{% elif link.title | lower == 'curseforge' %} hover-curseforge{% endif %}">{{ link.title }}</a>
+    {% endfor %}
+  </div>
+  {% endif %}
+
   <div class="columns is-multiline mb-5">
     {% for img in project.images %}
     <div class="column is-6-desktop is-6-tablet is-12-mobile">
