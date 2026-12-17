@@ -18,7 +18,7 @@ eleventyComputed:
     {% for img in project.images %}
     <div class="column is-6-desktop is-6-tablet is-12-mobile">
       <figure class="image is-16by9 bg-card border-blue">
-        <img src="{{ img }}" alt="{{ project.title }}">
+        <img src="{{ img }}" alt="{{ project.title }}" loading="lazy">
       </figure>
     </div>
     {% endfor %}
