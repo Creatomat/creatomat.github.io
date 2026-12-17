@@ -25,10 +25,10 @@ eleventyComputed:
   </div>
 
   <div class="content has-text-light mb-6">
-    <p>{{ post.body }}</p>
+    {{ post.body | markdown | safe }}
   </div>
 
   <footer class="box bg-surface border-blue text-muted is-size-7">
-    {{ post.footer }}
+    {{ post.footer | markdownInline | safe }}
   </footer>
 </article>

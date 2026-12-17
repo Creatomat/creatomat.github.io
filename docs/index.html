@@ -38,11 +38,11 @@ title: Home
   <div class="columns is-multiline is-mobile">
     {% for c in categories %}
     <div class="column is-3-desktop is-6-tablet is-6-mobile">
-      <a href="#cat-{{ c.slug }}" class="box is-block has-text-centered py-6 bg-card border-blue">
-        <figure class="image is-96x96 is-inline-block">
+      <a href="#cat-{{ c.slug }}" class="box is-block has-text-centered p-4 bg-card border-blue">
+        <figure class="image is-16by9">
           <img src="{{ c.img | default: "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3C/svg%3E" }}" alt="{{ c.title }}">
         </figure>
-        <p class="mt-4 mb-0">{{ c.title }}</p>
+        <p class="mt-3 mb-0">{{ c.title }}</p>
       </a>
     </div>
     {% endfor %}

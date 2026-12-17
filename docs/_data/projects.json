@@ -1,54 +1,118 @@
 [
   {
     "slug": "project-1",
-    "title": "Project 1",
-    "subtitle": "Subtitle 1",
-    "date": "2026-01-01",
-    "tags": ["Category 1"],
+    "title": "Better Animations",
+    "subtitle": "Overhaul your Minecraft player animations and bring them to life!",
+    "date": "Jan 4, 2024",
+    "tags": ["mc"],
     "images": [
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+      "/assets/projects/images/mc/better_animations_1.png",
+      "/assets/projects/images/mc/better_animations_2.png"
     ],
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    "footer": "Footer 1"
+    "body": "**Better Expressions** has been moved! Get it [here](https://modrinth.com/resourcepack/better-expressions)!\n\n## 📘 DESCRIPTION\n\n*Buttery Smooth!*\n\nOverhaul your Minecraft player animations and bring them to life!\nCompatible with almost all animation mods! Including Better Combat, Quark and Emotecraft emotes and Parcool!\n\nSupports both **Fabric** and **Forge**\n\n## ⚙️ INSTALLATION\n\n* Download the latest `Better_Animations.zip` file from the versions tab.\n* Download the required mods from the **Dependencies** tab.\n* Place the mods and the resourcepack in the appropriate folder. (e.g. `%appdata%/.minecraft/`)\n* Activate the resourcepack from the **Resource Packs** screen in-game.\n\n## ❗ DEPENDENCIES\n\n[Fabric API](https://modrinth.com/mod/fabric-api), [Entity Model Features](https://modrinth.com/mod/entity-model-features), [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures)\n\n## 📜 CREDITS\n\n[MincraftEinstein](https://modrinth.com/user/MincraftEinstein), [Qboi](https://modrinth.com/user/Qboi), Prairies, Mysty, SomeOddBall, Brosiyeah, YaBoiMoh, Quackinsons, Jeanne\n\n## 🧩 COMPATIBILITY\n\n**Works with!** — [playerAnimator](https://modrinth.com/mod/playeranimator), [Better Combat](https://modrinth.com/mod/better-combat), [Emotecraft](https://modrinth.com/mod/emotecraft), [Quark](https://modrinth.com/mod/quark), [3D Skin Layers](https://modrinth.com/mod/3dskinlayers), [ParCool!](https://modrinth.com/mod/parcool), [Not Enough Animations](https://modrinth.com/mod/not-enough-animations), [First-person Model](https://modrinth.com/mod/first-person-model)\n\n**Doesn't work with :(** — Improved Animations, [Serious Player Animations](https://modrinth.com/mod/serious-player-animations) and any other cem model mod besides EMF+ETF",
+    "footer": "[Modrinth](https://modrinth.com/resourcepack/better-animations) | [Source](https://github.com/Creatomat/Better-Animations) | [Issues](https://github.com/Creatomat/Better-Animations/issues) | License: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)"
   },
   {
     "slug": "project-2",
-    "title": "Project 2",
-    "subtitle": "Subtitle 2",
-    "date": "2026-01-02",
-    "tags": ["Category 2"],
+    "title": "Better Expressions",
+    "subtitle": "Express yourself through buttery smooth player animations!",
+    "date": "Sep 21, 2024",
+    "tags": ["mc"],
     "images": [
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+      "/assets/projects/images/mc/better_expressions_1.png",
+      "/assets/projects/images/mc/better_expressions_2.png"
     ],
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    "footer": "Footer 2"
+    "body": "*Those beautiful eyes...*\n\n**Made possible due to an Amazing collaboration between [Just Expressions](https://modrinth.com/resourcepack/just-expressions) and [Better Animations](https://modrinth.com/resourcepack/better-animations) that brings animated eyes to the Better Animations Model!**\n\n## About this pack\n\nOverhaul your Minecraft player animations and bring them to life!\nCompatible with almost all animation mods! Including Better Combat, Quark and Emotecraft emotes and Parcool!\n\nSupports both **fabric** and **forge**\n**REQUIRES EMF v2.1.0 or higher for v11.0 or higher of the pack**\n\n## Installation\n\n* Download the latest `Better_Expressions.zip` from the releases tab.\n* Download the mods from the **Dependencies** tab.\n* Place the mods and the resourcepack in the appropriate folder.\n* Activate the resourcepack in the 'resource packs' tab in-game.\n\n## Dependencies\n\n* [Fabric API](https://modrinth.com/mod/fabric-api)\n* [Entity Model Features](https://modrinth.com/mod/entity-model-features)\n* [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures)\n\n## Credits\n\nMincraftEinstein, Prairies, XyperCode, Mysty, SomeOddBall, Brosiyeah, YaBoiMoh, Quackinsons, Jeanne\n\n[FreshLX](https://modrinth.com/user/FreshLX/resourcepacks) for the original animations!\n[Traben](https://modrinth.com/user/Traben) for the initial animated eyes!\n[Ithan](https://modrinth.com/user/IthanMendoza) and [TrasTick](https://modrinth.com/user/TrasTick) for actually making it work easily and adding a bunch of eye types!\n\n## Compatibility\n\n**Mods/Packs that work flawlessly:** playerAnimator, Better Combat, EmoteCraft, Quark, 3d skin layers, Parcool, Not Enough Animations, First-person Model\n\n**Mods/Packs that DO NOT WORK:** Improved Animations, Serious Player Animations, any other cem model mod besides emf+etf",
+    "footer": "[Modrinth](https://modrinth.com/resourcepack/better-expressions) | [Source](https://github.com/Creatomat/Better-Animations) | [Issues](https://github.com/Creatomat/Better-Animations/issues) | License: [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)"
   },
   {
     "slug": "project-3",
-    "title": "Project 3",
-    "subtitle": "Subtitle 3",
-    "date": "2026-01-03",
-    "tags": ["Category 3"],
+    "title": "Better Mc Tools",
+    "subtitle": "Welcome to Better Minecraft Tools !! Better Minecraft tools is a vanilla friendly resourcepack for minecraft 1.19x and any version after that.",
+    "date": "Feb 24, 2022",
+    "tags": ["mc"],
     "images": [
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+      "/assets/projects/images/mc/bette_mc_tools_1.png",
+      "/assets/projects/images/mc/better_mc_tools_2.png"
     ],
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    "footer": "Footer 3"
+    "body": "## Welcome to Better Mc Tools!\n\nThis resourcepack aims to give that cool modded feel to the vanilla minecraft tools in a resourcepack!\nIt was inspired by Furfsky Reborn, Rlcraft, ATM modpack, Better MInecraft Modpack, and some google images.\n\n### Key Features\n\n* Most of the tools (swords, pickaxes, shears, etc.) have custom 3d models and 128x textures almost like a mod!\n* Works with optifine, iris, nvidium, vanilla and any other mods I can think of.\n* Compatible with all shaders and can be used over any other packs.\n\n### Video Showcase\n\n[Better Mc Tools (officially)](https://www.youtube.com/watch?v=NkR8TD-xBj4)\n\n**Enjoy Better Mc Tools!**",
+    "footer": "**WARNING:** DO NOT DOWNLOAD FOR ANY SITE BESIDES PLANET MINECRAFT, MODRINTH AND CURSEFORGE | [Modrinth](https://modrinth.com/resourcepack/better-minecraft-tools) | [Wiki](https://bettermctools.carrd.co/) | License: CC BY-SA 4.0"
   },
   {
     "slug": "project-4",
-    "title": "Project 4",
-    "subtitle": "Subtitle 4",
-    "date": "2026-01-04",
-    "tags": ["Category 4"],
+    "title": "Blocky Blocks",
+    "subtitle": "Minecraft but blockier!",
+    "date": "Feb 2, 2023",
+    "tags": ["mc"],
     "images": [
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E",
-      "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='180'%3E%3C/svg%3E"
+      "/assets/projects/images/mc/blocky_blocks_1.png",
+      "/assets/projects/images/mc/blocky_blocks_2.png"
     ],
-    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-    "footer": "Footer 4"
+    "body": "*Such blockiness!...*\n\nThis resource pack attempts to recreate the atmosphere of the Minecraft trailers while still offering a unique yet vanilla-esque style of textures. It is inspired by other packs like Barebones and OCD and still maintains true to vanilla texturing.\n\n## Key features\n\n* The tools depicted on the side of various workbenches (smiting table, crafting table, etc.) and designs on blocks with creeper faces remain unchanged.\n* Color schemes are consistent with the original Minecraft, with almost no new colors added.\n* Adheres to the OCD style, emphasizing clean lines and consistent textures.\n\n## Video showcase\n\n[Video Showcase on YouTube](https://www.youtube.com/watch?v=2jK_sixDvyw)",
+    "footer": "**WARNING:** DO NOT DOWNLOAD FOR ANY SITE BESIDES PLANET MINECRAFT, MODRINTH AND CURSEFORGE | [Modrinth](https://modrinth.com/resourcepack/blocky-blocks) | [Source](https://github.com/Creatomat/BlockyBlocks) | License: CC BY-SA 4.0"
+  },
+  {
+    "slug": "project-5",
+    "title": "Cloudy",
+    "subtitle": "Reverts the new clouds back to 1.21.5",
+    "date": "May 24, 2025",
+    "tags": ["mc"],
+    "images": [
+      "/assets/projects/images/mc/cloudy_1.png"
+    ],
+    "body": "*Old is gold!*\n\n## About this pack\n\nAdds back the old clouds from 1.21.5 before they were updated in snapshot 25w21a\n\n## Compatibility\n\nWorks on snapshot 25w21a and higher, no effect on older versions",
+    "footer": "[Modrinth](https://modrinth.com/resourcepack/cloudyct) | License: All Rights Reserved"
+  },
+  {
+    "slug": "project-6",
+    "title": "CreatoCapes",
+    "subtitle": "Custom Capes!",
+    "date": "Mar 23, 2024",
+    "tags": ["mc"],
+    "images": [
+      "/assets/projects/images/mc/creatocapes_1.png",
+      "/assets/projects/images/mc/creatocapes_2.png"
+    ],
+    "body": "*Custom capes!* **(ARCHIVED)**\n\n**NOTICE:** CreatoCapes has been officialy archived, all code and files under this project are now completely open source(ignore the LICENSE file in the relevant repos and files), feel free to modify, distribute or use this data as you see fit, all the relevant pages will still be maintained aswell as a version of the pack maintained for future minecraft versions, however, no code will be changed or fixed or added. Thank you for the support, Cre8to-Team.\n\n## Installation (mods)\n\n* **Install Fabric:** [Fabric](https://fabricmc.net/use/installer/)\n* **Download the following mods and place them in the mods folder:**\n  * [Fabric Api](https://modrinth.com/mod/fabric-api)\n  * [Entity Model Features](https://modrinth.com/mod/entity-model-features)\n  * [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures)\n* **Download the resourcepack from the releases tab and place it in the resourcepack folder:**\n  * [Releases](https://github.com/Creatomat/CreatoCapes/releases)\n* **Start the game and load the resourcepack**\n\n## Getting a custom cape\n\n* **Get a cape from the [capes folder](https://github.com/Creatomat/CreatoCapes/tree/main/Capes)**\n* **Visit the [cape convertor](https://creatomat.github.io/convertor/convertor) and follow these steps:**\n  1. Upload your skin\n  2. Upload your cape\n  3. Download the modified skin\n* **Finally Upload the skin you got in the minecraft launcher or the [minecraft site](https://www.minecraft.net/)**\n\n**WARNING: MAKE SURE YOUR SKIN TYPE IS SET TO 'SLIM' WHILE UPLOADING**",
+    "footer": "This project is free to use, modify and distribute as you see fit (the LICENSE files in the relevant repos and files are invalid as of 25th May 2024). Not affiliated, employed, or associated with Mojang or Minecraft. | [Modrinth](https://modrinth.com/resourcepack/creatocapes) | [Source](https://github.com/Creatomat/CreatoCapes) | [Issues](https://github.com/Creatomat/CreatoCapes/issues)"
+  },
+  {
+    "slug": "project-7",
+    "title": "Kinetic",
+    "subtitle": "Makes minecraft more dynamic!",
+    "date": "Mar 31, 2025",
+    "tags": ["mc"],
+    "images": [
+      "/assets/projects/images/mc/kinetic_1.png",
+      "/assets/projects/images/mc/kinetic_2.png"
+    ],
+    "body": "*Makes Minecraft more dynamic!*\n\nSupports both **Fabric** and **Forge**\n**REQUIRES EMF and ETF**\n**Needs Minecraft version 1.21.2 or higher**\n\n## About this pack\n\nThis pack adds subtle but *snappy* motion to otherwise static blocks — swinging signs, bouncing chests, and more!\nIt’s that little bit of spice your builds didn’t know they needed. Even vanilla players will love it.\n\n## Installation\n\n1. Download the latest `Kinetic.zip` from the releases tab\n2. Download the required mods from the **Dependencies** tab\n3. Drop everything into the proper `mods` and `resourcepacks` folders\n4. Enable the pack from the in-game Resource Pack menu\n\n## Dependencies\n\n* [Fabric API](https://modrinth.com/mod/fabric-api)\n* [Entity Model Features (EMF)](https://modrinth.com/mod/entity-model-features)\n* [Entity Texture Features (ETF)](https://modrinth.com/mod/entitytexturefeatures)",
+    "footer": "[Modrinth](https://modrinth.com/resourcepack/kineticct) | [Source](https://github.com/Creatomat/Kinetic/) | License: All Rights Reserved"
+  },
+  {
+    "slug": "project-8",
+    "title": "PigsCanFly",
+    "subtitle": "Turns your character into a pig!",
+    "date": "May 25, 2024",
+    "tags": ["mc"],
+    "images": [
+      "/assets/projects/images/mc/pigscanfly_1.png",
+      "/assets/projects/images/mc/pigscanfly_2.png"
+    ],
+    "body": "*Become the pig you were always meant to be*\n\n## About this pack\n\nEver wanted to oink instead of speak? Trot instead of walk? Squeal instead of scream? Well now you can.\n**PigsCanFly** turns your Minecraft player into a full-on pig — model, texture, all of it.\n\nNo frills. No fancy features. Just you… as a pig.\n\n## Installation\n\n1. Install **Fabric**\n2. Install these mods:\n   * [Fabric API](https://modrinth.com/mod/fabric-api)\n   * [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures)\n   * [Entity Model Features](https://modrinth.com/mod/entity-model-features)\n3. Drop this pack into your `resourcepacks` folder\n4. Enable it in-game\n5. Become pig\n\n## Compatibility\n\nNot compatible with **any** player-related mods.\nThey’re for people. You’re a pig now.\n¯\\\\\\_(ツ)\\_/¯\n\n## Known Issues\n\nCrouching, Flying, Capes, Swimming, holding items, armor, etc. are all broken right now as this pack is new.\nShould be fixed in the coming month, so please don't report these bugs!",
+    "footer": "**PigsCanFly © 2024** by Cre8to-Team is licensed under **CC BY-NC-SA 4.0** | [Modrinth](https://modrinth.com/resourcepack/pigscanfly) | [Source](https://github.com/Creatomat/PigsCanFly) | [Issues](https://github.com/Creatomat/PigsCanFly/issues)"
+  },
+  {
+    "slug": "project-9",
+    "title": "Workbenching",
+    "subtitle": "Immersive ui overhaul for your workbenches!",
+    "date": "Nov 20, 2024",
+    "tags": ["mc"],
+    "images": [
+      "/assets/projects/images/mc/workbenching_1.png",
+      "/assets/projects/images/mc/workbenching_2.png"
+    ],
+    "body": "This resource pack attempts to recreate the ui for most workbenches and containers. It brings the texture from the outside of the block into the interface! It adds a ton of immersion and some artistic touches and a modern dark mode too!\n\n## Key features\n\n* Dark mode ui!\n* Enhanced workbench ui!",
+    "footer": "**WARNING:** DO NOT DOWNLOAD FOR ANY SITE BESIDES PLANET MINECRAFT, MODRINTH AND CURSEFORGE | [Modrinth](https://modrinth.com/resourcepack/workbenching) | [Source](https://github.com/Creatomat/Workbenching) | License: [All Rights Reserved](https://github.com/Creatomat/Workbenching/blob/main/LICENSE)"
   }
 ]
