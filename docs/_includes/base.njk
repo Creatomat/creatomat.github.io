@@ -89,15 +89,44 @@
     {{ content | safe }}
   </main>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"></script>
   <script>
     const vantaQuery = window.matchMedia("(max-width: 768px)");
+    const reducedMotionQuery = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const loadedScripts = new Map();
     let vantaEffect;
+    let vantaToken = 0;
 
-    function initVanta() {
-      if (vantaEffect) vantaEffect.destroy();
+    function loadScript(src) {
+      if (!loadedScripts.has(src)) {
+        loadedScripts.set(src, new Promise((resolve, reject) => {
+          const s = document.createElement("script");
+          s.src = src;
+          s.async = true;
+          s.onload = resolve;
+          s.onerror = reject;
+          document.head.appendChild(s);
+        }));
+      }
+      return loadedScripts.get(src);
+    }
+
+    async function initVanta() {
+      const token = ++vantaToken;
+      if (vantaEffect) {
+        vantaEffect.destroy();
+        vantaEffect = null;
+      }
+      if (reducedMotionQuery.matches) return;
+
+      const isMobile = vantaQuery.matches;
+      await loadScript("https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js");
+      await loadScript(
+        isMobile
+          ? "https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.waves.min.js"
+          : "https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.globe.min.js"
+      );
+      if (token !== vantaToken || reducedMotionQuery.matches || vantaQuery.matches !== isMobile) return;
+
       const base = {
         el: "#vanta-bg",
         mouseControls: false,
@@ -108,13 +137,14 @@
         scale: 1.00,
         scaleMobile: 1.00
       };
-      vantaEffect = vantaQuery.matches
+      vantaEffect = isMobile
         ? VANTA.WAVES({ ...base, color: 0x0d1b42, shininess: 35.00, waveHeight: 15.00, waveSpeed: 0.75, zoom: 0.85 })
         : VANTA.GLOBE({ ...base, color: 0x5D7CE2, color2: 0x8CB4FF, backgroundColor: 0x040712 });
     }
 
-    initVanta();
-    vantaQuery.addEventListener("change", initVanta);
+    initVanta().catch(() => {});
+    vantaQuery.addEventListener("change", () => initVanta().catch(() => {}));
+    reducedMotionQuery.addEventListener("change", () => initVanta().catch(() => {}));
 
     const mobileBtn = document.getElementById("mobile-menu-btn");
     const mobilePanel = document.getElementById("mobile-nav-panel");

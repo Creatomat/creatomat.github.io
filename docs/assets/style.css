@@ -37,6 +37,7 @@ main {
   position: fixed;
   inset: 0;
   z-index: -1;
+  background: radial-gradient(circle at 75% 35%, rgba(93, 124, 226, 0.24) 0%, rgba(13, 27, 66, 0.5) 45%, #040712 85%);
 }
 
 #vanta-bg::after {
@@ -112,5 +113,14 @@ a.box.bg-card .image img { object-fit: cover; }
   }
   #vanta-bg::after {
     background: linear-gradient(to bottom, rgba(4, 7, 18, 0.75) 0%, rgba(4, 7, 18, 0.35) 100%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #vanta-bg {
+    background: radial-gradient(circle at 75% 35%, rgba(93, 124, 226, 0.24) 0%, rgba(13, 27, 66, 0.5) 45%, #040712 85%);
+  }
+  #vanta-bg canvas {
+    display: none;
   }
 }
