@@ -17,7 +17,7 @@ eleventyComputed:
   {% if project.links and project.links.length %}
   <div class="buttons mb-5">
     {% for link in project.links %}
-    <a href="{{ link.contents }}" class="button bg-surface border-blue{% if link.title | lower == 'modrinth' %} hover-modrinth{% elif link.title | lower == 'curseforge' %} hover-curseforge{% endif %}">{{ link.title }}</a>
+    <a href="{{ link.contents }}" class="button bg-surface border-blue{% if link.title | lower == 'modrinth' %} hover-modrinth{% elif link.title | lower == 'curseforge' %} hover-curseforge{% elif link.title | lower == 'youtube' %} hover-youtube{% endif %}">{{ link.title }}</a>
     {% endfor %}
   </div>
   {% endif %}
